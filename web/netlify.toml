@@ -1,9 +1,7 @@
-# Netlify settings for the Eleventy site (paths are relative to this web/ folder).
+# Netlify settings for the single-page site (paths are relative to this web/ folder).
+# The page is plain HTML, so there is nothing to build. The command below stops
+# Netlify falling back to an old build command saved in the site's UI settings.
+# The previous Eleventy site is kept in ../eleventy-site-backup.
 [build]
-  command = "yarn build"
-  publish = "_site"
-
-[build.environment]
-  NODE_VERSION = "20"
-  # Event dates/times and the upcoming/past split are calculated in UK time.
-  TZ = "Europe/London"
+  command = "echo 'Static site: no build step'"
+  publish = "."

@@ -1,0 +1,60 @@
+# Redirects from the old multi-page AVM site (kept in ../eleventy-site-backup) to the new single page.
+# Netlify uses the first rule that matches, and matches with or without a trailing slash.
+# Rules are not forced, so files that exist on the new site (index.html, thanks.html, images) are still served.
+# Each old section goes to the most relevant part of the page.
+
+# About AVM, our work and the programmes that move to gold-youth -> "Our story so far"
+/about-us             /#story    301
+/about-us.html        /#story    301
+/about-us/*           /#story    301
+/our-work             /#story    301
+/our-work.html        /#story    301
+/projects             /#story    301
+/projects.html        /#story    301
+/projects/*           /#story    301
+/education            /#story    301
+/education.html       /#story    301
+/education/*          /#story    301
+/environment          /#story    301
+/environment.html     /#story    301
+/environment/*        /#story    301
+/water                /#story    301
+/water.html           /#story    301
+/water/*              /#story    301
+
+# Health programmes -> Unite Support Malawi section
+/health               /#health   301
+/health.html          /#health   301
+/health/*             /#health   301
+
+# Sam's Village
+/sams-village         /#village  301
+/sams-village.html    /#village  301
+/sams-village/*       /#village  301
+
+# Donating, fundraising, volunteering and Gift Aid -> "Ways to give"
+/get-involved         /#give     301
+/get-involved.html    /#give     301
+/get-involved/*       /#give     301
+/celebrate-and-give   /#give     301
+/celebrate-and-give.html /#give  301
+/giftaidform          /#give     301
+/giftaidform.html     /#give     301
+/giftaidformsuccess   /#give     301
+/giftaidformsuccess.html /#give  301
+
+# The shop has closed -> FAQ, which explains this
+/shop                 /#faq      301
+/shop.html            /#faq      301
+/shop/*               /#faq      301
+
+# News and events -> top of the page
+/news                 /          301
+/news.html            /          301
+/news/*               /          301
+/events               /          301
+/events.html          /          301
+/events/*             /          301
+
+# Everything else from the old site (privacy statement, search, old images, PDFs and files)
+/*                    /          301
